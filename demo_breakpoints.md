@@ -1,4 +1,6 @@
-# Demo Breakpoints — Gurukul Frontend
+# Demo Breakpoints
+
+## Gurukul Frontend
 
 Potential demo risks:
 

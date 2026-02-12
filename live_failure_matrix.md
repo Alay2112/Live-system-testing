@@ -1,6 +1,6 @@
 # Live Failure Matrix 
 
-##Gurukul Frontend
+## Gurukul Frontend
 
 | Scenario | Action | Observed Behavior | User Impact | Severity |
 |--------|--------|------------------|------------|----------|
