@@ -1,4 +1,6 @@
-# Demo Safe Checklist — Gurukul Frontend
+# Demo Safe Checklist 
+
+## Gurukul Frontend
 
 - [x] Frontend loads successfully
 - [x] Login flow functional
@@ -13,3 +15,19 @@ Risk items:
 - [ ] Account deletion not functional
 - [ ] Forgot/change password unavailable
 - [ ] Reflect refresh reloads full section
+
+
+## EMS Frontend
+
+- [x] Teacher login functional
+- [x] Super Admin login functional
+- [x] School Admin login functional
+- [x] No crashes observed
+- [ ] Consistent loading indicators
+- [ ] All submit buttons guarded against duplicates
+- [ ] Search usability stable
+- [ ] Post-action redirects consistent
+
+Performance:
+- ~2s load (normal)
+- ~4s load (Slow 3G)
