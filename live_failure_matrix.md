@@ -25,7 +25,7 @@ System remains usable under throttled network.
 | DB-driven pages | Access data-heavy views | Higher latency during DB fetch | Slower UX | Medium |
 | Global search | Type full name in search | Search triggers on first character, prevents full input | Inaccurate / difficult searching | Medium |
 | Super Admin – Create Admin | Click create admin | No loading indicator shown | Unclear action feedback | Medium |
-| Super Admin – Create Admin | Spam create button | Multiple requests sent | Duplicate admins possible | High |
+| Super Admin – Create Admin | Spam create button | Multiple requests sent | multiple toast messages shown | Medium |
 | Super Admin – Create School | Click create | Blank page displayed | Workflow blocked | High |
 | Teacher – Create Lesson | Create lesson | No redirect to “My Lessons” | Workflow confusion | Medium |
 | Teacher – My Students | Click refresh | Refresh non-functional | Cannot manually refresh data | Medium |
