@@ -26,7 +26,7 @@ System remains usable under throttled network.
 | Global search | Type full name in search | Search triggers on first character, prevents full input | Inaccurate / difficult searching | Medium |
 | Super Admin – Create Admin | Click create admin | No loading indicator shown | Unclear action feedback | Medium |
 | Super Admin – Create Admin | Spam create button | Multiple requests sent | multiple toast messages shown | Medium |
-| Super Admin – Create School | Click create | Blank page displayed | Workflow blocked | High |
+| Super Admin – Create School | Click create school | API returns 422, React throws Minified Error #31, blank page shown | School creation blocked, UI crashes | High |
 | Teacher – Create Lesson | Create lesson | No redirect to “My Lessons” | Workflow confusion | Medium |
 | Teacher – My Students | Click refresh | Refresh non-functional | Cannot manually refresh data | Medium |
 | School Admin – Teachers Search | Search teachers | Same early-trigger search issue | Hard to locate teachers | Medium |

@@ -17,7 +17,7 @@ No critical crashes or blocking UI observed.
 Potential demo risks:
 
 - Performance degradation under slow network (~4s on 3G).
-- Blank screen during school creation.
+- Create School flow crashes frontend (422 API + React error), resulting in blank screen.
 - Parent creation flow non-functional.
 - Parent–student link deletion broken.
 - Multiple duplicate entries possible due to spammable submit buttons.

@@ -37,5 +37,6 @@ Concerns:
 - Several create/update actions lack loading feedback.
 - Search usability degraded.
 - Critical flows (create school, create parent, link deletion) broken.
+- Create School triggers backend 422 and frontend crash, blocking school onboarding.
 
 Overall EMS readiness: Partially stable. Requires guardrail hardening around workflows, duplicate prevention, and UX feedback before public demo.
